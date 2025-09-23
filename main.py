@@ -27,8 +27,8 @@ def find_currency(text: str) -> list:
 
 
 def get_text_from_user():
-    print("\n Enter your text :")
-    print("\nPress twice to continue")
+    print("\n Enter your text(press twice to continue):")
+
     text = input()
     return text
 
@@ -36,11 +36,11 @@ def main():
     print("Welcome to the regex data extraction tool")
 
     while True:
-        print("\n " + "="*50)
+        print("="*50)
         print("REGEX DATA EXTRACTION TOOL")
         print("="*50)
         print("1. Extract data from text")
-        print("2. use sample text")
+        print("2. Use sample text")
         print("3. Exit")
 
         choice = input("\nEnter your choice(1-3): ").strip()
@@ -66,7 +66,7 @@ def main():
                 print("No text entered")
 
         elif choice == "2":
-            sample_text = "you can contact me at j.don@example.con or call 123-456-7890. visit https://www.example.com . price for the product is 19.99$ #hashtag "
+            sample_text = "you can contact me at j.don@example.con or call 123-456-7890. visit https://www.example.com . price for the product is $19.99 #hashtag "
             print("using sample text:")
             print(f"'{sample_text}'")
 
@@ -92,7 +92,7 @@ def main():
             print("Invalid choice! please enter 1, 2, or 3.")
 
         if choice != "3":
-            cont = input("\nPress Enter to continue or 'q' to quit: ").strip().lower()
+            cont = input("\nPress Enter to go back to the main menu or 'q' to quit: ").strip().lower()
             if cont == "q":
                 print("Thank you for using regex data extraction tool")
                 break

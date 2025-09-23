@@ -1,7 +1,8 @@
-#it
-this is a python-based data extraction tool using Regular Expressions (regex) to identify and extract various data from text.
+# Regex data extraction tool
 
-#project overview
+this is a Python-based data extraction tool using Regular Expressions (regex) to identify and extract various data from text.
+
+# project overview
 this project is a simple command-line application that demonstration how regex is used. it identifies common data types such as email address,URLs, phone number, hashtags and currency amounts from any given text.
 
 the application allows the user to paste their own text for analysis or use the sample text the showcase the application's functionality.
@@ -13,13 +14,13 @@ the application allows the user to paste their own text for analysis or use the 
 4. hashtag extraction, finds social media hashtags like #example 
 5. currency extraction, detects dollar amounts 
 
-setup
+## setup
 this project requires python 
 
-1.clone the repository 
+1. clone the repository 
  git clone https://github.com/lilianeuwase2/alu_regex-data-extraction-lilianeuwase2.git
  
-2.change to the directory containing the python file
+2. change to the directory containing the python file
   cd alu_regex-data-extraction-lilianeuwase2
 3. run the script
    python main.py
