@@ -12,7 +12,7 @@ def find_urls(text: str) -> list:
 
 
 def find_phone_numbers(text: str) -> list:
-    pattern = r'\(?\d){3}\)?[-.s}]\d{3}[-.\s]\d{4}'
+    pattern = r'\(?\d{3}\)?[-.\s]?\d{3}[-.\s]?\d{4}'
     return re.findall(pattern, text)
 
 
@@ -28,16 +28,9 @@ def find_currency(text: str) -> list:
 
 def get_text_from_user():
     print("\n Enter your text :")
-    lines = []
-
-    while True:
-        line = input()
-        if line == "":
-            break
-        line.append(line)
-
-    return "\n".join(lines)
-
+    print("\nPress twice to continue")
+    text = input()
+    return text
 
 def main():
     print("Welcome to the regex data extraction tool")
@@ -51,6 +44,7 @@ def main():
         print("3. Exit")
 
         choice = input("\nEnter your choice(1-3): ").strip()
+
         if choice == "1":
             text = get_text_from_user()
             if text.strip():
@@ -60,7 +54,7 @@ def main():
                 hashtags = find_hashtags(text)
                 currency = find_currency(text)
 
-                print("\EXTRACTION RESULTS:")
+                print("\nEXTRACTION RESULTS:")
                 print("="*40)
                 print(f"Emails: {emails}")
                 print(f"URLs: {urls}")
@@ -72,7 +66,7 @@ def main():
                 print("No text entered")
 
         elif choice == "2":
-            sample_text = "you can contact me at j.don@example.con or call 123-456-7890. visit https://www.example.com . price for the product is 19.9$ #hashtag "
+            sample_text = "you can contact me at j.don@example.con or call 123-456-7890. visit https://www.example.com . price for the product is 19.99$ #hashtag "
             print("using sample text:")
             print(f"'{sample_text}'")
 
@@ -82,7 +76,7 @@ def main():
             hashtags = find_hashtags(sample_text)
             currency = find_currency(sample_text)
 
-            print("\EXTRACTION RESULTS:")
+            print("\nEXTRACTION RESULTS:")
             print("="*40)
             print(f"Emails: {emails}")
             print(f"URLs: {urls}")
